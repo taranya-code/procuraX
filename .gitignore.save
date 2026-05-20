@@ -1,0 +1,19 @@
+uUuU# Python
+venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+
+# Environment
+.env
+
+# Vite
+dist/
+
+# VSCode
+.vscode/
+
+# Mac/Linux
+.DS_Store
