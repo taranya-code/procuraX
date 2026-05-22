@@ -1,7 +1,7 @@
 from sqlalchemy import create_engine
 from sqlalchemy.orm import sessionmaker, declarative_base
 
-DATABASE_URL = "postgresql://procuraxuser:password123@localhost/procurax"
+DATABASE_URL = "postgresql://postgres:postgres123@localhost/procurax"
 
 engine = create_engine(DATABASE_URL)
 
